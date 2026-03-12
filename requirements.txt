@@ -4,3 +4,4 @@ openai
 stripe
 requests
 pydantic
+python-multipart
